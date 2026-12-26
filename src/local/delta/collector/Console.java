@@ -491,6 +491,7 @@ final class Console extends Ui {
             option("plus","手动添加配方","按制造站添加，所有账号共用",()->new ManualRecipePanel(this).show());
             option("refresh","重置配方","恢复所有账号的配方目录，清除排除记录、手动配方及对应的制造目标和队列项",()->ManualRecipePanel.reset(this));
             group("帮助与关于");
+            option("refresh",AppUpdates.BUTTON,"检查应用更新",app::checkUpdates);
             option("book","使用指南","快速上手与安全说明",app::reviewGuide);
             final String qqGroup=FeedbackPanel.GROUP;
             option("copy","更新与反馈QQ群","群号："+qqGroup,()->{

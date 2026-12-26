@@ -8,7 +8,7 @@ import android.widget.Toast;
 /** This lab package never checks, downloads or installs production updates. */
 final class AppUpdates {
     static final String REPO="iras1/DeltaForceAssistant-Android";
-    static final String BUTTON="本地说明";
+    static final String BUTTON="检测更新";
     private final Main app;
     AppUpdates(Main app){this.app=app;}
     void onFocus(){}
