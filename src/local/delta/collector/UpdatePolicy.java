@@ -21,7 +21,7 @@ final class UpdatePolicy {
         return last==0 || now<last || now-last>=(retry?3600000L:86400000L);
     }
     static String failure(int status){
-        if(status==404)return "暂无可访问的正式版本。仓库可能尚未公开，或还没有发布正式版。";
+        if(status==404)return "暂无可访问的版本。仓库可能尚未公开，或还没有发布版本。";
         if(status==403 || status==429)return "GitHub 暂时限制访问，请稍后再试。";
         return "无法获取版本信息，请稍后再试。";
     }
